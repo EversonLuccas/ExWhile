@@ -1,0 +1,9 @@
+public class Repeticao {
+    public static void main(String[] args) {
+        int cc = 0;
+        while (cc <= 10) {
+            System.out.println("Pular " + cc);
+            cc++;
+        }
+    }
+}
